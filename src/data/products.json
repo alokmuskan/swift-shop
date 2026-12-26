@@ -1,0 +1,54 @@
+
+[
+  {
+    "id": "1",
+    "name": "EcoComfort Sneakers",
+    "category": "Footwear",
+    "price": 119.99,
+    "image": "https://images.unsplash.com/photo-1600180758895-2b0b6e8c3b77?auto=format&fit=crop&w=400&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1600180758895-2b0b6e8c3b77?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1589927986089-35812389fc3f?auto=format&fit=crop&w=800&q=80"
+    ],
+    "specs": {
+      "Material": "Recycled mesh",
+      "Weight": "250g",
+      "Warranty": "2 years"
+    },
+    "description": "Lightweight, breathable, and sustainably produced sneakers perfect for everyday wear."
+  },
+  {
+    "id": "2",
+    "name": "Silk Travel Pillow",
+    "category": "Travel",
+    "price": 39.5,
+    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=400&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1600180758895-2b0b6e8c3b77?auto=format&fit=crop&w=800&q=80"
+    ],
+    "specs": {
+      "Material": "100% Silk",
+      "Dimensions": "12x12x8 inches",
+      "Warranty": "1 year"
+    },
+    "description": "A plush, hypoallergenic pillow that provides comfort on any journey."
+  },
+  {
+    "id": "3",
+    "name": "Minimalist Leather Wallet",
+    "category": "Accessories",
+    "price": 59.0,
+    "image": "https://images.unsplash.com/photo-1587300003388-59208cc962cb?auto=format&fit=crop&w=400&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1587300003388-59208cc962cb?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1592213884523-0a1e1c5b1d86?auto=format&fit=crop&w=800&q=80"
+    ],
+    "specs": {
+      "Material": "Full-grain leather",
+      "Capacity": "6 cards, 2 cash slots",
+      "Warranty": "3 years"
+    },
+    "description": "Sleek, durable, and designed for the modern minimalist."
+  }
+]
