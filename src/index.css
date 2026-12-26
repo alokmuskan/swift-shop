@@ -1,0 +1,18 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom utilities for brand colors */
+.bg-primary {
+  @apply bg-[#e57155];
+}
+.text-primary {
+  @apply text-[#e57155];
+}
+.bg-secondary {
+  @apply bg-[#b88259];
+}
+.text-secondary {
+  @apply text-[#b88259];
+}
